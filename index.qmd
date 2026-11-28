@@ -1,8 +1,8 @@
 ---
-title: "Statistiek B (AJ 2025-2026)"
+title: "Statistiek B (AJ 2026-2027)"
 ---
 
-Welkom op de website voor de cursus Statistiek B (Schakelprogramma OOW en BaOnd, academiejaar 2025 - 2026). 
+Welkom op de website voor de cursus Statistiek B (schakelprogramma's Opleidings- en onderwijswetenschappen, Master Basisonderwijs en Veiligheidswetenschappen, academiejaar 2026 - 2027). 
 
 Op deze website vind je alle informatie en leermiddelen voor het vak. 
 
@@ -14,7 +14,7 @@ Het cursusmateriaal voor dit vak is het open leerpakket dat we opstelden.
 
 ## Contactmomenten
 
-Dit onderdeel van de websit bundelt de informatie per contactmoment. Voor elk contactmoment kan je hier de slides vinden, net als ook het materiaal dat hoort bij de computer lab oefeningen. 
+Dit onderdeel van de website bundelt de informatie per contactmoment. Voor elk contactmoment kan je hier de slides vinden, net als ook het materiaal dat hoort bij de computer lab oefeningen. 
 
 ## Online (R) oefeningen
 
@@ -28,7 +28,7 @@ Tijdens de fysieke contactmomenten trachten we tijd vrij te maken om jullie oefe
 
 ## ZSO (Zelfstudie opdrachten)
 
-Voor dit vak hebben we ook een set van ZSO's opgestelt. Deze opdrachten gaan een stapje verder dan de online R oefeningen op deze website. Voor de ZSO's dien je ook de datasets op je eigen pc in `RStudio` op te laden en aan de slag te gaan met bijvoorbeeld een R-script op je pc om de analyses uit te voeren. Deze ZSO's zijn cruciaal om je goed voor te bereiden op de gehele workflow van werken in `RStudio` en `R`, wat ook getoetst zal worden op het examen. 
+Voor dit vak hebben we ook een set van ZSO's opgesteld. Deze opdrachten gaan een stapje verder dan de online R oefeningen op deze website. Voor de ZSO's dien je ook de datasets op je eigen pc in `RStudio` op te laden en aan de slag te gaan met bijvoorbeeld een R-script op je pc om de analyses uit te voeren. Deze ZSO's zijn cruciaal om je goed voor te bereiden op de gehele workflow van werken in `RStudio` en `R`, wat ook getoetst zal worden op het examen. 
 
 ## Rapporteren
 

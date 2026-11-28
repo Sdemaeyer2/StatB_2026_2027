@@ -22,74 +22,15 @@ gerichte vragen te stellen aan de docenten.
 Hieronder vind je een overzicht van de verschillende contactmomenten en
 welke thema's aan bod zullen komen.
 
-+------------+--------------+------------+--------------+----------------------------------+
-| Contact-   | Datum        | Uur        | Lokaal       | Onderwerp                        |
-| moment     |              |            |              |                                  |
-+============+==============+============+==============+==================================+
-| [C1](      | 11/02/2026   | 18u - 21u  | Plenair:     | Van onderzoeksvraag naar methode |
-| C1/C1.qmd) |              |            | S.R.008      |                                  |
-|            |              |            |              | t-test                           |
-|            |              |            | Computer     |                                  |
-|            |              |            | labs: S.N.   |                                  |
-|            |              |            | 202 en S.N.  |                                  |
-|            |              |            | 302          |                                  |
-+------------+--------------+------------+--------------+----------------------------------+
-| [C2](      | 18/02/2026   | 17u - 19u  | Plenair:     | ANOVA                            |
-| C2/C2.qmd) |              |            | S.R.008      |                                  |
-|            |              |            |              | Kruistabel                       |
-|            |              |            | Computer     |                                  |
-|            |              |            | labs: S.N.   |                                  |
-|            |              |            | 202 en S.N.  |                                  |
-|            |              |            | 302          |                                  |
-+------------+--------------+------------+--------------+----------------------------------+
-| [C3](      | 25/02/2026   | 17u - 19u  | Plenair:     | Covariantie en correlatie        |
-| C3/C3.qmd) |              |            | S.R.008      |                                  |
-|            |              |            |              | Bivariate regressie              |
-|            |              |            | Computer     |                                  |
-|            |              |            | labs: S.N.   |                                  |
-|            |              |            | 102 en S.N.  |                                  |
-|            |              |            | 202          |                                  |
-+------------+--------------+------------+--------------+----------------------------------+
-| [C4](      | 11/03/2026   | 17u - 19u  | Plenair:     | Assumpties bij regressie         |
-| C4/C4.qmd) |              |            | S.R.008      |                                  |
-|            |              |            |              | Meervoudige regressie            |
-|            |              |            | Computer     |                                  |
-|            |              |            | labs: S.N.   |                                  |
-|            |              |            | 202 en S.N.  |                                  |
-|            |              |            | 302          |                                  |
-+------------+--------------+------------+--------------+----------------------------------+
-| [C5](      | 01/04/2026   | 17u - 19u  | Plenair:     | Regressie met dummyvariabelen en |
-| C5/C5.qmd) |              |            | S.R.008      | interacties                      |
-|            |              |            |              |                                  |
-|            |              |            | Computer     |                                  |
-|            |              |            | labs: S.N.   |                                  |
-|            |              |            | 202 en S.N.  |                                  |
-|            |              |            | 302          |                                  |
-+------------+--------------+------------+--------------+----------------------------------+
-| [C6](      | 22/04/2026   | 17u - 19u  | Plenair:     | Regressie met dummyvariabelen en |
-| C6/C6.qmd) |              |            | S.R.008      | interacties                      |
-|            |              |            |              |                                  |
-|            |              |            | Computer     |                                  |
-|            |              |            | labs: S.N.   |                                  |
-|            |              |            | 202 en S.N.  |                                  |
-|            |              |            | 302          |                                  |
-+------------+--------------+------------+--------------+----------------------------------+
-| [C7](      | 29/04/2026   | 17u - 19u  | Plenair:     | Oefensessie                      |
-| C7/C7.qmd) |              |            | S.R.008      |                                  |
-|            |              |            |              |                                  |
-|            |              |            | Computer     |                                  |
-|            |              |            | labs: S.N.   |                                  |
-|            |              |            | 202 en S.N.  |                                  |
-|            |              |            | 302          |                                  |
-+------------+--------------+------------+--------------+----------------------------------+
-| C8         | 20/05/2026   | 17u - 19u  | Plenair:     | Oefensessie                      |
-|            |              |            | S.R.008      |                                  |
-|            |              |            |              |                                  |
-|            |              |            | Computer     |                                  |
-|            |              |            | labs: S.N.   |                                  |
-|            |              |            | 202 en S.N.  |                                  |
-|            |              |            | 302          |                                  |
-+------------+--------------+------------+--------------+----------------------------------+
+| Contactmoment | Datum | Uur | Hoorcollege (plenair) | Computer labs | Onderwerp |
+|---|---|---|---|---|---|
+| [C1](C1/C1.qmd) | wo 10/02/2027 | 18u - 21u | S.R.001 (18u - 19u) | S.N.202 en S.N.302 (19u - 21u) | Van onderzoeksvraag naar methode; t-test |
+| [C2](C2/C2.qmd) | wo 24/02/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | ANOVA; kruistabel |
+| [C3](C3/C3.qmd) | wo 10/03/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Covariantie en correlatie; bivariate regressie |
+| [C4](C4/C4.qmd) | wo 24/03/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Assumpties bij regressie; meervoudige regressie |
+| [C5](C5/C5.qmd) | wo 14/04/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Regressie met dummyvariabelen en interacties |
+| [C6](C6/C6.qmd) | wo 28/04/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Regressie met dummyvariabelen en interacties |
+| [C7](C7/C7.qmd) | wo 12/05/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Oefensessie |
+| C8 | wo 19/05/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Oefensessie |
 
-
-
+: Alle lokalen bevinden zich op de Stadscampus. {tbl-colwidths="[10,13,10,17,22,28]"}

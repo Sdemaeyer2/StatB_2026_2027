@@ -6,9 +6,9 @@ title: "Open Leerpakket"
 ::: {.callout-tip icon=false}
 ## <i class="fa-solid fa-book"></i> Handboek
 
-*Bivariate en multivariate statistiek met R. Een openleerpakket.* De Maeyer, Coertjens en Ardies (2012)
+*Bivariate en multivariate statistiek: Een Open Leerpakket met R.* De Maeyer, Coertjens en Ardies
 
-Dit boek is verkrijgbaar in de winkel van ACCO.
+Dit boek is verkrijgbaar via [Lannoo](https://www.lannoo.com/nl-be/kennis-wetenschap-natuur/bivariate-en-multivariate-statistiek-9789038219127).
 
 Bij de verschillende hoofdstukken in het boek horen een allerlei datasets die gehanteerd worden in het boek. Deze datasets kan je hier downloaden als één zip-file:
 

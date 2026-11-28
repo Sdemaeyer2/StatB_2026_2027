@@ -8,7 +8,7 @@ website:
   announcement: 
     icon: info-circle
     dismissable: true
-    content: "**Alert** - deze website is nog in ontwikkeling - feedback altijd welkom via sven.demaeyer@uantwperen.be"
+    content: "**Alert** - deze website is nog in ontwikkeling - feedback altijd welkom via sven.demaeyer@uantwerpen.be"
     type: primary
     position: above-navbar
   google-analytics: 
@@ -24,7 +24,7 @@ website:
   reader-mode: true
   page-footer:
     right: "Gemaakt met veel ❤ en [Quarto](https://quarto.org/)."
-    left: "&copy; CC-By Universiteit Antwerpen, 2024"
+    left: "&copy; CC-By Universiteit Antwerpen, 2027"
 
   sidebar: 
     style: "docked"
@@ -74,6 +74,8 @@ website:
             href: Zelftest_correlaties.qmd
           - text: "Bivariate regressie"
             href: Zelftest_bivariate_regressie.qmd
+          - text: "Assumpties regressie"
+            href: Zelftest_assumpties_regressie.qmd
             
       - text: "Computer labs"
         href: computer_labs.qmd
@@ -112,6 +114,8 @@ website:
             href: Scrollytelling_pages/OLS.qmd
           - text: "R-kwadraat uitgelegd"
             href: Scrollytelling_pages/R_kwadraat.qmd
+          - text: "Dummyvariabelen"
+            href: Scrollytelling_pages/Dummyvariabelen.qmd
           - text: "Betrouwbaarheidsintervallen"
             href: Scrollytelling_pages/CI.qmd
           - text: "De t-toets"
@@ -141,7 +145,7 @@ website:
         href: https://www.uantwerpen.be/nl/
         text: "uantwerpen.be/nl/"
       - icon: github
-        href: https://github.com/Sdemaeyer2/STATB_2425
+        href: https://github.com/Sdemaeyer2/StatB_2026_2027
         text: "Statistiek B"
 
 lang: nl
