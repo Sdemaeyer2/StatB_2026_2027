@@ -21,9 +21,9 @@ Je kan een inferentiële kwantitatieve analyse uitvoeren. Bovendien ben je in st
 Hiertoe onderscheiden we de volgende deelvaardigheden:
 
 -   je kan bij een bepaald analysemodel de meest gepaste analysetechniek kiezen;
--   je kan kruistabel-analyse uitvoeren, interpreteren, het resultaat grafisch voorstellen en hierover rapporteren;
 -   je kan een t-test uitvoeren, de resultaten ervan interpreteren en hierover rapporteren;
 -   je kan een ANOVA uitvoeren, de resultaten ervan interpreteren en hierover rapporteren;
+-   je kan kruistabel-analyse uitvoeren, interpreteren, het resultaat grafisch voorstellen en hierover rapporteren;
 -   je kan de correlatie tussen variabelen visueel voorstellen, berekenen, interpreteren en erover rapporteren;
 -   je kan een bivariate en multivariate regressieanalyse uitvoeren, de resultaten ervan interpreteren en hierover rapporteren en de resultaten visualiseren;
 -   je kan de assumpties bij lineaire regressieanalyse nagaan;
@@ -46,8 +46,8 @@ Voor dit vak zijn 8 contactmomenten voorzien. Om meerwaarde te halen uit de cont
 
 | Contactmoment | Onderwerp | Hoofdstuk cursus |
 |---|---|---|
-| C1 | Van onderzoeksvraag naar methode; t-test | Aan de slag met R, H1, H3 |
-| C2 | ANOVA; kruistabellen | H2, H4 |
+| C1 | Van onderzoeksvraag naar methode; t-test | Aan de slag met R, H1, H2 |
+| C2 | ANOVA; kruistabellen | H3, H4 |
 | C3 | Covariantie en correlatie; bivariate regressie | H5, H6 |
 | C4 | Assumpties bij regressie; meervoudige regressie | H7, H8 |
 | C5 | Regressie als lingua franca: centreren, standaardiseren, dummyvariabelen | H9 (deel 1) |

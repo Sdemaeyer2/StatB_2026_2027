@@ -10,7 +10,7 @@ Dit eerste contactmoment behandelt volgende inhouden:
 
 ## Voorbereiding
 
-![](/images/icons/book.png){width="30"} Verwerk eerst *Aan de slag met R*, daarna Hoofdstuk 1 en Hoofdstuk 3 uit de [cursus](/Cursus.qmd)
+![](/images/icons/book.png){width="30"} Verwerk eerst *Aan de slag met R*, daarna Hoofdstuk 1 en Hoofdstuk 2 uit de [cursus](/Cursus.qmd)
 
 ![](/images/icons/tip.png){width="30"} [Projecten in RStudio](/Extra/Projecten.qmd): zet vóór de les een RStudio-project op voor dit vak
 

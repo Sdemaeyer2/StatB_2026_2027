@@ -24,8 +24,8 @@ welke thema's en hoofdstukken uit de [cursus](/Cursus.qmd) aan bod zullen komen.
 
 | Contactmoment | Datum | Uur | Hoorcollege (plenair) | Computer labs | Onderwerp | Hoofdstuk cursus |
 |---|---|---|---|---|---|---|
-| [C1](C1/C1.qmd) | wo 10/02/2027 | 18u - 21u | S.R.001 (18u - 19u) | S.N.202 en S.N.302 (19u - 21u) | Van onderzoeksvraag naar methode; t-test | Aan de slag met R, H1, H3 |
-| [C2](C2/C2.qmd) | wo 24/02/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | ANOVA; kruistabel | H2, H4 |
+| [C1](C1/C1.qmd) | wo 10/02/2027 | 18u - 21u | S.R.001 (18u - 19u) | S.N.202 en S.N.302 (19u - 21u) | Van onderzoeksvraag naar methode; t-test | Aan de slag met R, H1, H2 |
+| [C2](C2/C2.qmd) | wo 24/02/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | ANOVA; kruistabel | H3, H4 |
 | [C3](C3/C3.qmd) | wo 10/03/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Covariantie en correlatie; bivariate regressie | H5, H6 |
 | [C4](C4/C4.qmd) | wo 24/03/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Assumpties bij regressie; meervoudige regressie | H7, H8 |
 | [C5](C5/C5.qmd) | wo 14/04/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Regressie als lingua franca: centreren, standaardiseren, dummyvariabelen | H9 (deel 1) |

@@ -38,9 +38,9 @@ Deze cursus vervangt het Open Leerpakket (OLP) *Bivariate en multivariate statis
 |---|---|---|
 | Aan de slag met R | Werken in een project, packages, codestijl, code en formules lezen | C1 |
 | 1 | De keuze van de meest gepaste analysetechniek | C1 |
-| 2 | Kruistabellen | C2 |
-| 3 | De t-test | C1 |
-| 4 | ANOVA | C2 |
+| 2 | De t-test | C1 |
+| 3 | ANOVA | C2 |
+| 4 | Kruistabellen | C2 |
 | 5 | Correlatie | C3 |
 | 6 | Bivariate regressie | C3 |
 | 7 | Assumpties bij regressie | C4 |

@@ -10,7 +10,7 @@ Dit tweede contactmoment behandelt volgende inhouden:
 
 ## Voorbereiding
 
-![](/images/icons/book.png){width="30"} Verwerk Hoofdstuk 2 en Hoofdstuk
+![](/images/icons/book.png){width="30"} Verwerk Hoofdstuk 3 en Hoofdstuk
 4 uit de [cursus](/Cursus.qmd)
 
 ![](/images/icons/singletutorial.png){width="30"} [Online (R) Oefeningen
