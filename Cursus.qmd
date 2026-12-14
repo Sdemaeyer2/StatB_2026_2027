@@ -9,7 +9,9 @@ aliases:
 
 *Bivariate en multivariate statistiek. Cursus Statistiek B, met toepassingen in R.* Sven De Maeyer en Sofie Vermeiren
 
-De cursus verschijnt als online boek en als pdf. De links komen op deze pagina vóór de start van het vak.
+[<i class="fa-solid fa-book-open"></i> Lees de cursus online](https://sdemaeyer2.github.io/statb-cursus/)
+
+[<i class="fa-solid fa-file-pdf"></i> Download de cursus als pdf](https://sdemaeyer2.github.io/statb-cursus/Bivariate-en-multivariate-statistiek.pdf)
 
 De datasets die in de cursus gebruikt worden, kan je hier downloaden als één zip-bestand. Pak het uit in de map van je RStudio-project: zo komen de bestanden in een submap `data`, zoals in de cursus.
 
