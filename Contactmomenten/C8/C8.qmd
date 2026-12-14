@@ -1,0 +1,15 @@
+---
+title: "Contactmoment 8"
+---
+
+Dit laatste contactmoment is een oefensessie in de computerlokalen. Je werkt zelfstandig aan oefeningen over de hele cursus, en de docenten zijn aanwezig om je vragen te beantwoorden.
+
+## Voorbereiding
+
+![](/images/icons/book.png){width="30"} Herhaal de hoofdstukken uit de [cursus](/Cursus.qmd) waar je nog twijfels over hebt, en noteer je vragen
+
+![](/images/icons/singletutorial.png){width="30"} Breng je eigen script mee dat je ook op het examen wil gebruiken
+
+## Lesmateriaal
+
+![](/images/icons/guided-practice.png){width="30"} Oefeningen (volgen)

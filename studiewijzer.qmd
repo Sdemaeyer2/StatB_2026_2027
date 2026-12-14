@@ -28,19 +28,32 @@ Hiertoe onderscheiden we de volgende deelvaardigheden:
 -   je kan een bivariate en multivariate regressieanalyse uitvoeren, de resultaten ervan interpreteren en hierover rapporteren en de resultaten visualiseren;
 -   je kan de assumpties bij lineaire regressieanalyse nagaan;
 -   je kan variabelen centreren, standaardiseren en dummificeren;
--   je kan de resultaten van een regressie met gecentreerde, gestandaardiseerde en dummy-variabelen (al dan niet met inbegrip van interactie-effecten) uitvoeren, interpreteren en rapporteren.
+-   je kan de resultaten van een regressie met gecentreerde, gestandaardiseerde en dummy-variabelen (al dan niet met inbegrip van interactie-effecten) uitvoeren, interpreteren en rapporteren;
+-   je kan R-code voor deze analyses regel per regel lezen en uitleggen;
+-   je kan een AI-assistent code laten schrijven voor deze analyses en die code en de uitleg kritisch nakijken.
 
 # Leermateriaal
 
-Het handboek *Bivariate en multivariate statistiek: Een Open Leerpakket met R* van De Maeyer, Coertjens en Ardies vormt het studiemateriaal voor dit opleidingsonderdeel. Dit boek is verkrijgbaar bij [Lannoo](https://www.lannoo.com/nl-be/kennis-wetenschap-natuur/bivariate-en-multivariate-statistiek-9789038219127). We raden je aan om telkens voor de les het hoofdstuk (of de hoofdstukken) voor die les door te nemen. 
+De cursus *Bivariate en multivariate statistiek. Cursus Statistiek B, met toepassingen in R* van Sven De Maeyer en Sofie Vermeiren vormt het studiemateriaal voor dit opleidingsonderdeel. De cursus vervangt het Open Leerpakket (OLP) van De Maeyer, Coertjens en Ardies. Je vindt hem, samen met de datasets, op de pagina [Cursus](Cursus.qmd). We raden je aan om telkens voor de les het hoofdstuk (of de hoofdstukken) voor die les door te nemen.
 
-Naast dit verplichte cursusmateriaal zijn er ook zelfstudieopdrachten (ZSO’s) op Blackboard terug te vinden. Deze ZSO’s zijn telkens oefeningen waarin de aangereikte leerstof moet worden toegepast op reële datasets. Ook de respons op deze oefeningen is beschikbaar op Blackboard. 
+Naast dit verplichte cursusmateriaal zijn er ook zelfstudieopdrachten (ZSO’s) op deze website. Deze ZSO’s zijn telkens oefeningen waarin de aangereikte leerstof moet worden toegepast op reële datasets. Ook de respons op deze oefeningen vind je op deze website.
 
 Voor dit opleidingsonderdeel maken we gebruik van de softwarepakketten R en RStudio. Deze zijn gratis te downloaden van www.r-project.org en www.posit.co en kunnen op de courante besturingssystemen geïnstalleerd worden. Studenten die nog niet vertrouwd zijn met het werken met R kunnen best eerst het boek ‘Univariate statistiek voor de menswetenschappen. Een openleerpakket in R’ van De Maeyer, van Daal en Vandervieren doornemen. Dit boek is o.a. verkrijgbaar bij Acco. 
 
 # Schematisch overzicht
 
-Voor dit vak zijn 8 contactmomenten voorzien. Om meerwaarde te halen uit de contactmomenten dien je op voorhand de relevante hoofdstukken uit het OLP door te nemen en de bijhorende videolessen te bekijken.  
+Voor dit vak zijn 8 contactmomenten voorzien. Om meerwaarde te halen uit de contactmomenten dien je op voorhand de relevante hoofdstukken uit de cursus door te nemen en de bijhorende videolessen te bekijken. Data, uren en lokalen vind je bij [Contactmomenten](Contactmomenten/Contactmomenten.qmd).
+
+| Contactmoment | Onderwerp | Hoofdstuk cursus |
+|---|---|---|
+| C1 | Van onderzoeksvraag naar methode; t-test | Aan de slag met R, H1, H3 |
+| C2 | ANOVA; kruistabellen | H2, H4 |
+| C3 | Covariantie en correlatie; bivariate regressie | H5, H6 |
+| C4 | Assumpties bij regressie; meervoudige regressie | H7, H8 |
+| C5 | Regressie als lingua franca: centreren, standaardiseren, dummyvariabelen | H9 (deel 1) |
+| C6 | Regressie als lingua franca: interactie-effecten | H9 (deel 2) |
+| C7 | Examensimulatie | Alle |
+| C8 | Oefensessie | Alle |
 
 # Evaluatie
 

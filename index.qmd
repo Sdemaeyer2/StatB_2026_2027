@@ -8,9 +8,9 @@ Op deze website vind je alle informatie en leermiddelen voor het vak.
 
 Wat kan je op deze website allemaal terugvinden?
 
-## Open Leer Pakket
+## Cursus
 
-Het cursusmateriaal voor dit vak is het open leerpakket dat we opstelden.
+Het studiemateriaal voor dit vak is de cursus *Bivariate en multivariate statistiek*, die het vroegere Open Leerpakket (OLP) vervangt. Op de pagina [Cursus](Cursus.qmd) vind je de cursus, de datasets en wat er nieuw is.
 
 ## Contactmomenten
 

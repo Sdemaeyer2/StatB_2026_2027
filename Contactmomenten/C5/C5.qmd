@@ -2,19 +2,17 @@
 title: "Contactmoment 5"
 ---
 
-Dit contactmoment hebben we het over:
+Hoofdstuk 9 (*Regressie als lingua franca*) verdelen we over twee contactmomenten. In dit eerste deel hebben we het over:
 
--   Regressie-analyse als Lingua Franca
--   Werken met dummy-variabelen
--   Interactie-effecten
+-   regressie als één taal voor alle technieken
+-   centreren en standaardiseren
+-   werken met dummyvariabelen: een t-test en een ANOVA als regressie
+-   kwalitatieve en kwantitatieve predictoren samen in één model
+-   een eerste kennismaking met interactie-effecten (twee kwalitatieve predictoren)
 
 ## Voorbereiding
 
-![](/images/icons/book.png){width="30"} Verwerk Hoofdstuk 10 [Download nieuwe versie HFDST 10](/OLP/OLP%20Statistiek2%20-%20Hoofdstuk%2010%20-%20nieuw.pdf)
-
-![](/images/icons/singletutorial.png){width="30"} Online (R) Oefeningen bij regressie met dummy-variabelen (deze moeten nog worden uitgewerkt)
-
-![](/images/icons/singletutorial.png){width="30"} Online (R) Oefeningen bij interactie effecten (deze moeten nog worden uitgewerkt)
+![](/images/icons/book.png){width="30"} Verwerk Hoofdstuk 9 uit de [cursus](/Cursus.qmd), tot en met het deel over interacties tussen twee kwalitatieve predictoren
 
 ## Lesmateriaal
 
