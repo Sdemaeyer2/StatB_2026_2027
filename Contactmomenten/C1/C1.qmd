@@ -10,7 +10,9 @@ Dit eerste contactmoment behandelt volgende inhouden:
 
 ## Voorbereiding
 
-![](/images/icons/book.png){width="30"} Verwerk Hoofdstuk 1 en Hoofdstuk 3 uit het OLP
+![](/images/icons/book.png){width="30"} Verwerk eerst *Aan de slag met R*, daarna Hoofdstuk 1 en Hoofdstuk 2 uit de [cursus](/Cursus.qmd)
+
+![](/images/icons/tip.png){width="30"} [Projecten in RStudio](/Extra/Projecten.qmd): zet vóór de les een RStudio-project op voor dit vak
 
 ![](/images/icons/singletutorial.png){width="30"} [Online (R) Oefeningen t-test](/Zelftest_t_test.qmd)
 

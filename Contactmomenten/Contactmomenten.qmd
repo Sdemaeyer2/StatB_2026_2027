@@ -20,17 +20,17 @@ gerichte vragen te stellen aan de docenten.
 :::
 
 Hieronder vind je een overzicht van de verschillende contactmomenten en
-welke thema's aan bod zullen komen.
+welke thema's en hoofdstukken uit de [cursus](/Cursus.qmd) aan bod zullen komen.
 
-| Contactmoment | Datum | Uur | Hoorcollege (plenair) | Computer labs | Onderwerp |
-|---|---|---|---|---|---|
-| [C1](C1/C1.qmd) | wo 10/02/2027 | 18u - 21u | S.R.001 (18u - 19u) | S.N.202 en S.N.302 (19u - 21u) | Van onderzoeksvraag naar methode; t-test |
-| [C2](C2/C2.qmd) | wo 24/02/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | ANOVA; kruistabel |
-| [C3](C3/C3.qmd) | wo 10/03/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Covariantie en correlatie; bivariate regressie |
-| [C4](C4/C4.qmd) | wo 24/03/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Assumpties bij regressie; meervoudige regressie |
-| [C5](C5/C5.qmd) | wo 14/04/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Regressie met dummyvariabelen en interacties |
-| [C6](C6/C6.qmd) | wo 28/04/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Regressie met dummyvariabelen en interacties |
-| [C7](C7/C7.qmd) | wo 12/05/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Oefensessie |
-| C8 | wo 19/05/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Oefensessie |
+| Contactmoment | Datum | Uur | Hoorcollege (plenair) | Computer labs | Onderwerp | Hoofdstuk cursus |
+|---|---|---|---|---|---|---|
+| [C1](C1/C1.qmd) | wo 10/02/2027 | 18u - 21u | S.R.001 (18u - 19u) | S.N.202 en S.N.302 (19u - 21u) | Van onderzoeksvraag naar methode; t-test | Aan de slag met R, H1, H2 |
+| [C2](C2/C2.qmd) | wo 24/02/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | ANOVA; kruistabel | H3, H4 |
+| [C3](C3/C3.qmd) | wo 10/03/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Covariantie en correlatie; bivariate regressie | H5, H6 |
+| [C4](C4/C4.qmd) | wo 24/03/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Assumpties bij regressie; meervoudige regressie | H7, H8 |
+| [C5](C5/C5.qmd) | wo 14/04/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Regressie als lingua franca: centreren, standaardiseren, dummyvariabelen | H9 (deel 1) |
+| [C6](C6/C6.qmd) | wo 28/04/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Regressie als lingua franca: interactie-effecten | H9 (deel 2) |
+| [C7](C7/C7.qmd) | wo 12/05/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Examensimulatie | Alle |
+| [C8](C8/C8.qmd) | wo 19/05/2027 | 17u - 19u | S.M.001 (17u - 18u) | S.N.201 en S.N.302 (18u - 19u) | Oefensessie | Alle |
 
-: Alle lokalen bevinden zich op de Stadscampus. {tbl-colwidths="[10,13,10,17,22,28]"}
+: Alle lokalen bevinden zich op de Stadscampus. {tbl-colwidths="[9,12,9,15,19,21,15]"}

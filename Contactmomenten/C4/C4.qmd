@@ -6,15 +6,13 @@ Volgende inhouden komen aan bod:
 
 -   assumpties bij regressie-analyse
 
--   mutlivariate regressie-analyse
+-   meervoudige regressie-analyse
 
 ## Voorbereiding
 
-![](/images/icons/book.png){width="30"} Verwerk Hoofdstuk 7 en Hoofdstuk 8 uit het OLP
+![](/images/icons/book.png){width="30"} Verwerk Hoofdstuk 7 en Hoofdstuk 8 uit de [cursus](/Cursus.qmd)
 
 ![](/images/icons/singletutorial.png){width="30"} [Online (R) Oefeningen assumpties regressie-analyse](/Zelftest_assumpties_regressie.qmd)
-
-![](/images/icons/singletutorial.png){width="30"} Online (R) Oefeningen multivariate regressie-analyses
 
 ![](/images/icons/zz_video_camera.png){width="30"} [Screencast assumpties nagaan](https://youtu.be/SVqlXVBYnsY?si=QoS9dFiEayXrOf7x)
 

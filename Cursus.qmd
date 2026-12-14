@@ -1,0 +1,48 @@
+---
+title: "Cursus Statistiek B"
+aliases:
+  - OLP.html
+---
+
+::: {.callout-tip icon=false}
+## <i class="fa-solid fa-book"></i> Cursus
+
+*Bivariate en multivariate statistiek. Cursus Statistiek B, met toepassingen in R.* Sven De Maeyer en Sofie Vermeiren
+
+[<i class="fa-solid fa-book-open"></i> Lees de cursus online](https://sdemaeyer2.github.io/statb-cursus/)
+
+[<i class="fa-solid fa-file-pdf"></i> Download de cursus als pdf](https://sdemaeyer2.github.io/statb-cursus/Bivariate-en-multivariate-statistiek.pdf)
+
+De datasets die in de cursus gebruikt worden, kan je hier downloaden als één zip-bestand. Pak het uit in de map van je RStudio-project: zo komen de bestanden in een submap `data`, zoals in de cursus.
+
+[<i class="fa-solid fa-file-zip"></i> Alle databestanden van de cursus](/Cursus/Data_cursus.zip)
+
+- `Ondertitels.RData`, `Ondertitels_kern.RData` en `Ondertitels_kern_breed.RData`: de ondertitelstudie, het leidende voorbeeld van de cursus
+- `Pisa.RData`: gegevens van Vlaamse leerlingen uit PISA 2009, voor oefeningen in een andere context
+:::
+
+Deze cursus vervangt het Open Leerpakket (OLP) *Bivariate en multivariate statistiek: Een Open Leerpakket met R* dat we tot vorig jaar gebruikten. We danken Liesje Coertjens en Jan Ardies, die als coauteurs van het OLP dit vak mee vorm gaven.
+
+## Wat is er nieuw?
+
+- **Eén leidend voorbeeld.** Doorheen de cursus volgen we één (gesimuleerde) studie: het effect van ondertitels op het leren van Engels. Elke techniek beantwoordt een andere vraag over dezelfde studie. In de oefeningen werk je daarnaast met andere contexten.
+- **Moderne R-code.** We werken met de `tidyverse` en met gangbare packages die op de pc's in de computerlokalen staan. Het eigen functiebestand *OLP2 Functies.R* is niet meer nodig.
+- **Leesbare code.** Elke functie en elk argument staat op een eigen regel. Bij nieuwe code vind je een kader *Lees de code* dat regel per regel uitlegt wat er gebeurt.
+- **Oefening en respons samen.** De respons staat direct onder de oefening, niet meer achteraan het hoofdstuk.
+- **Formules in gewone taal.** Bij elke formule vind je een kader *Lees de formule*: wat ze in woorden zegt en een rekenvoorbeeld stap voor stap.
+- **Code lezen en werken met AI.** Elk hoofdstuk eindigt met oefeningen om code te leren lezen, en met een oefening om een AI-assistent code te laten schrijven en die kritisch na te kijken.
+
+## Hoofdstukken en contactmomenten
+
+| Hoofdstuk | Onderwerp | Contactmoment |
+|---|---|---|
+| Aan de slag met R | Werken in een project, packages, codestijl, code en formules lezen | C1 |
+| 1 | De keuze van de meest gepaste analysetechniek | C1 |
+| 2 | De t-test | C1 |
+| 3 | ANOVA | C2 |
+| 4 | Kruistabellen | C2 |
+| 5 | Correlatie | C3 |
+| 6 | Bivariate regressie | C3 |
+| 7 | Assumpties bij regressie | C4 |
+| 8 | Meervoudige regressie | C4 |
+| 9 | Regressie als lingua franca | C5 en C6 |

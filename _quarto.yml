@@ -40,8 +40,8 @@ website:
       - text: "Welkom"
         href: index.qmd
         
-      - text: "Open Leer Pakket"
-        href: OLP.qmd
+      - text: "Cursus"
+        href: Cursus.qmd
       
       - section: "Contactmomenten"
         href: Contactmomenten/Contactmomenten.qmd
@@ -60,6 +60,8 @@ website:
             href: Contactmomenten/C6/C6.qmd
           - text: "C7"
             href: Contactmomenten/C7/C7.qmd
+          - text: "C8"
+            href: Contactmomenten/C8/C8.qmd
 
       - section: "Online (R) oefeningen"
         href: Penguins.qmd

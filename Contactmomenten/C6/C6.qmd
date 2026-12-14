@@ -2,19 +2,19 @@
 title: "Contactmoment 6"
 ---
 
-Dit contactmoment hebben we het over:
+Dit is het tweede deel van Hoofdstuk 9 (*Regressie als lingua franca*). We hebben het over:
 
--   Regressie-analyse als Lingua Franca
--   Werken met dummy-variabelen
--   Interactie-effecten
+-   interactie-effecten tussen een kwalitatieve en een kwantitatieve predictor
+-   interacties interpreteren, in een grafiek tonen en rapporteren
+-   waarom we bij een interactie altijd de hoofdeffecten mee opnemen (en waarom centreren dan helpt)
 
 ## Voorbereiding
 
-![](/images/icons/book.png){width="30"} Verwerk Hoofdstuk 10 [Download nieuwe versie HFDST 10](/OLP/OLP%20Statistiek2%20-%20Hoofdstuk%2010%20-%20nieuw.pdf)
+![](/images/icons/book.png){width="30"} Verwerk de rest van Hoofdstuk 9 uit de [cursus](/Cursus.qmd), vanaf het deel over een kwalitatieve en een kwantitatieve predictor
 
 ## Lesmateriaal
 
-![](/images/icons/zz_slides.png){width="30"} [Slides Contactmoment 6]
+![](/images/icons/zz_slides.png){width="30"} Slides Contactmoment 6 (volgen)
 
 ![](/images/icons/zz_video_camera.png){width="30"} Lesopname (terug te vinden op Blackboard)
 
